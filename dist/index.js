@@ -27225,7 +27225,7 @@ var package_default = {
   publishConfig: {
     access: "public"
   },
-  version: "1.7.0-crab.1",
+  version: "1.7.0-crab.2",
   description: "",
   main: "dist/index.js",
   bin: {
@@ -27287,7 +27287,7 @@ var package_default = {
   },
   dependencies: {
     "@agentclientprotocol/sdk": "^1.4.0",
-    "@openai/codex": "^0.148.0",
+    "@openai/codex": "0.150.1",
     diff: "^9.0.0",
     open: "^11.0.1",
     "vscode-jsonrpc": "^9.0.1",
